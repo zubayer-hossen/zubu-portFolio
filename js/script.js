@@ -11,7 +11,7 @@ window.addEventListener('load', function(){
 // iTyped 
 
 window.ityped.init(document.querySelector('.iTyped'), {
-    strings: ["I'm a Web Developer", 'I Love Html5', 'I Love CSS3', 'I Love Jquery', 'I Love Laravel'],
+    strings: ["Hello, I am Zubayer Hossen", 'I Love Coding', 'I Love React', 'I Love Node js', 'I Love Mongodb', "I Love Express js'"],
     loop: true
 });
 
